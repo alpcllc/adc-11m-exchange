@@ -1,5 +1,6 @@
 # Mail Calendar Dashboard
 
+codex/review-repository-structure-3pua60
 This folder contains the first simple version of a future read-only Gmail and Google Calendar dashboard.
 
 The current app is a Python Streamlit prototype that uses sample/mock data only. It does not connect to Gmail, Google Calendar, Google APIs, or any external service yet.
@@ -33,3 +34,10 @@ streamlit run mail_calendar_dashboard/app.py
 - Uses hard-coded mock data only.
 - Read-only UI; it does not send emails, update events, or mark tasks complete.
 - No OAuth, Gmail API, or Google Calendar API integration has been added yet.
+
+This folder is reserved for a future read-only Gmail and Google Calendar dashboard.
+
+The planned dashboard will provide a separate interface for viewing Gmail messages and Google Calendar events without modifying, sending, deleting, or otherwise changing user data.
+
+No application code has been built here yet.
+main 
